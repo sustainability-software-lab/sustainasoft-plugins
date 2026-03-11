@@ -1,0 +1,29 @@
+{
+    "name": "ssl-plugins",
+    "owner": {
+        "name": "Sustainability Software Lab",
+        "url": "https://github.com/sustainability-software-lab"
+    },
+    "metadata": {
+        "description": "Custom Claude Code agents, skills, and commands for Sustainability Software Lab projects"
+    },
+    "plugins": [
+        {
+            "name": "github-workflow",
+            "source": "./plugins/github-workflow",
+            "description": "Commands for creating and fixing GitHub issues directly from Claude Code",
+            "homepage": "https://github.com/sustainability-software-lab/ssl-plugins",
+            "repository": "https://github.com/sustainability-software-lab/ssl-plugins",
+            "license": "MIT",
+            "keywords": [
+                "github",
+                "issues",
+                "workflow",
+                "project-management",
+                "claude-code"
+            ],
+            "category": "development",
+            "strict": false
+        }
+    ]
+}
