@@ -1,5 +1,5 @@
 {
-    "name": "ssl-plugins",
+    "name": "sustainasoft-plugins",
     "owner": {
         "name": "Sustainability Software Lab",
         "url": "https://github.com/sustainability-software-lab"
@@ -12,8 +12,8 @@
             "name": "github-workflow",
             "source": "./plugins/github-workflow",
             "description": "Commands for creating and fixing GitHub issues directly from Claude Code",
-            "homepage": "https://github.com/sustainability-software-lab/ssl-plugins",
-            "repository": "https://github.com/sustainability-software-lab/ssl-plugins",
+            "homepage": "https://github.com/sustainability-software-lab/sustainasoft-plugins",
+            "repository": "https://github.com/sustainability-software-lab/sustainasoft-plugins",
             "license": "MIT",
             "keywords": [
                 "github",

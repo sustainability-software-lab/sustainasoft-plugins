@@ -1,19 +1,19 @@
 # Sustainability Software Lab Plugins
 
-[![Install in Claude Code](https://img.shields.io/badge/Claude%20Code-Install%20Plugin-blue)](https://github.com/sustainability-software-lab/ssl-plugins)
+[![Install in Claude Code](https://img.shields.io/badge/Claude%20Code-Install%20Plugin-blue)](https://github.com/sustainability-software-lab/sustainasoft-plugins)
 
 Custom Claude Code agents, skills, and commands for [Sustainability Software Lab](https://github.com/sustainability-software-lab) projects.
 
 ## Installation
 
 ```bash
-/plugin marketplace add sustainability-software-lab/ssl-plugins
+/plugin marketplace add sustainability-software-lab/sustainasoft-plugins
 ```
 
 Or install individual plugins:
 
 ```bash
-/plugin add sustainability-software-lab/ssl-plugins/plugins/github-workflow
+/plugin add sustainability-software-lab/sustainasoft-plugins/plugins/github-workflow
 ```
 
 ## Plugins
@@ -40,7 +40,7 @@ Commands for managing GitHub issues directly from Claude Code — no browser req
 ## Repository Structure
 
 ```
-ssl-plugins/
+sustainasoft-plugins/
 ├── .claude-plugin/
 │   └── marketplace.json       # Plugin registry for /plugin marketplace
 └── plugins/
