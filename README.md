@@ -1,4 +1,4 @@
-# SSL Plugins
+# Sustainability Software Lab Plugins
 
 [![Install in Claude Code](https://img.shields.io/badge/Claude%20Code-Install%20Plugin-blue)](https://github.com/sustainability-software-lab/ssl-plugins)
 
